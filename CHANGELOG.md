@@ -1,3 +1,12 @@
+## 1.7.1 (2026-12-01)
+
+### Fixes
+
+- Black-and-white film looks can keep one color, red to purple, in Standard, Vivid, or Positive Film colors, on the Fn page and in RAW development.
+- The Recipes lists in ADJ and MENU start with Off, which turns off Film Look, Grain, Glow, and the border and sets Standard with Auto white balance.
+- The Fn page of the Solarized looks shows only High/Low Key, Sharpness, Keep Color, and Clarity, as on GR IV Monochrome.
+- GRKit is in Spanish on a camera set to Español.
+
 ## 1.7.0 (2026-11-30)
 
 ### Features
